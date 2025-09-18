@@ -15,7 +15,11 @@ public class Multadd
         
         System.out.println(multadd(b, 0.5, a));
         //log10 + log20 = log10 + log(10*2) = log10 + log10 + log2 = log10 * 2 + log2
-        System.out.println(multadd(Math.log(10), 2, Math.log(2)));
+
+        double c = Math.log(10) / Math.log(10);
+        double d = Math.log(2) / Math.log(10);
+        
+        System.out.println(multadd(c, 2, d));
         System.out.println(expSum(2.0));
         
     }
